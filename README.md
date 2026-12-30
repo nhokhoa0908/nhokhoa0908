@@ -6,7 +6,7 @@
       .---------------.       khoa@viettel-idc
     .'  CLOUD COMPUTE  '.     ---------------------------------------------
    /   .-------------.   \    Name      : Nguyễn Nho Khoa
-   \_____________________/    Role      : Product Engineer - VMware Cloud
+   \_____________________/    Role      : VMware Cloud Product Engineer
           |   |   |           Company   : Viettel IDC
     +-------------------+     Location  : Ho Chi Minh City, Vietnam
     | [===] [===]  (*)  |     Education : FPT University (2020 - 2024)
