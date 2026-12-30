@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Khoa%20Nguyen%20Nho&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Product%20Engineer%20%E2%80%A2%20Cloud%20Compute%20%26%20VM%20Services%20%40%20Viettel%20IDC&descAlignY=62&descSize=16&animation=fadeIn" alt="Khoa Nguyen Nho Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Khoa%20Nguyen%20Nho&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Product%20Engineer%20-%20Cloud%20Compute%20and%20VM%20Services&descAlignY=62&descSize=16&animation=fadeIn" alt="Khoa Nguyen Nho Banner" width="100%" />
 </p>
 
 <!-- Typing Subtitle -->
