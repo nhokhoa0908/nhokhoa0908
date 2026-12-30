@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%80%94+Nguy%E1%BB%85n+Nho+Khoa+%7C+Cloud+%26+Systems+Engineer;%24+ssh+khoa%40viettel-idc+%E2%80%94+VMware+Cloud+%26+VM+Services;%24+verify-certs+%E2%80%94+Security%2B+%7C+CCNA+%7C+CyberOps+%7C+IELTS+7.0" alt="Terminal Prompt Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%80%94+Nguy%E1%BB%85n+Nho+Khoa+%7C+Cloud+%26+Systems+Engineer;%24+ssh+khoa%40viettel-idc+%E2%80%94+Cloud+Compute+%26+VM+Services;%24+verify-certs+%E2%80%94+Security%2B+%7C+CCNA+%7C+CyberOps+%7C+IELTS+7.0" alt="Terminal Prompt Typing SVG" />
 </p>
 
 ```text
       .---------------.       khoa@viettel-idc
     .'  CLOUD COMPUTE  '.     ---------------------------------------------
    /   .-------------.   \    Name      : Nguyễn Nho Khoa
-   \_____________________/    Role      : Product Engineer (VMware Cloud)
+   \_____________________/    Role      : Product Engineer (Cloud & VMs)
           |   |   |           Company   : Viettel IDC
     +-------------------+     Location  : Ho Chi Minh City, Vietnam
     | [===] [===]  (*)  |     Education : FPT University (2020 - 2024)
@@ -14,12 +14,26 @@
     | [===] [===]  (*)  |                 Cisco CCNA (2024-2027)
     +-------------------+                 Cisco CyberOps Associate (2022)
     | [===] [===]  (*)  |                 IELTS Academic 7.0 (2026-2028)
-    +-------------------+     Focus     : VMware, Cloud, Cisco, IaC, Sec
+    +-------------------+     Focus     : Cloud, VMware, Cisco, IaC, Sec
                               Contact   : nhokhoa0908@gmail.com
 ```
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nhokhoa8429b/"><img src="https://img.shields.io/badge/%3E_linkedin-Nguy%E1%BB%85n_Nho_Khoa-0D1117?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn" /></a>&nbsp;<a href="mailto:nhokhoa0908@gmail.com"><img src="https://img.shields.io/badge/%3E_mail-nhokhoa0908%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=22C55E&labelColor=161B22" alt="Email" /></a>&nbsp;<a href="https://www.credly.com/badges/f3ba5cfb-38c7-4c03-a04a-e0732b94f74a/linked_in_profile"><img src="https://img.shields.io/badge/%3E_cert-Security%2B_ce-0D1117?style=flat-square&logo=comptia&logoColor=EF4444&labelColor=161B22" alt="CompTIA Security+ ce" /></a>&nbsp;<a href="https://www.credly.com/badges/0b0c4310-ec7e-48bb-814a-e62399b7ad56/linked_in_profile"><img src="https://img.shields.io/badge/%3E_cert-Cisco_CCNA-0D1117?style=flat-square&logo=cisco&logoColor=38BDF8&labelColor=161B22" alt="Cisco CCNA" /></a>&nbsp;<a href="https://www.credly.com/badges/5ebfbebd-4228-4579-86d8-3e1c98ca30f1/linked_in_profile"><img src="https://img.shields.io/badge/%3E_cert-CyberOps-0D1117?style=flat-square&logo=cisco&logoColor=38BDF8&labelColor=161B22" alt="Cisco CyberOps Associate" /></a>
+  <a href="https://www.linkedin.com/in/nhokhoa8429b/">
+    <img src="https://img.shields.io/badge/%3E_linkedin-Nguy%E1%BB%85n_Nho_Khoa-0D1117?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nhokhoa0908@gmail.com">
+    <img src="https://img.shields.io/badge/%3E_mail-nhokhoa0908%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=22C55E&labelColor=161B22" alt="Email" />
+  </a>
+  <a href="https://www.credly.com/badges/f3ba5cfb-38c7-4c03-a04a-e0732b94f74a/linked_in_profile">
+    <img src="https://img.shields.io/badge/%3E_cert-Security%2B_ce-0D1117?style=flat-square&logo=comptia&logoColor=EF4444&labelColor=161B22" alt="CompTIA Security+ ce" />
+  </a>
+  <a href="https://www.credly.com/badges/0b0c4310-ec7e-48bb-814a-e62399b7ad56/linked_in_profile">
+    <img src="https://img.shields.io/badge/%3E_cert-Cisco_CCNA-0D1117?style=flat-square&logo=cisco&logoColor=38BDF8&labelColor=161B22" alt="Cisco CCNA" />
+  </a>
+  <a href="https://www.credly.com/badges/5ebfbebd-4228-4579-86d8-3e1c98ca30f1/linked_in_profile">
+    <img src="https://img.shields.io/badge/%3E_cert-CyberOps-0D1117?style=flat-square&logo=cisco&logoColor=38BDF8&labelColor=161B22" alt="Cisco CyberOps Associate" />
+  </a>
 </p>
 
 ---
@@ -28,8 +42,8 @@
 
 ```yaml
 cloud_virtualization:
-  - VMware Cloud & vSphere
   - Cloud Compute & VM Services
+  - VMware vSphere
   - AWS (EC2, VPC, Subnets)
 
 iac_automation:
@@ -59,8 +73,8 @@ monitoring_security:
 ### `$ journalctl -u career.service --reverse`
 
 ```log
-[2026-09 .. PRESENT] Viettel IDC | Product Engineer (VMware Cloud & VM Services)
-  └─ Engineering and operating VMware-based Cloud Compute & VM infrastructure.
+[2026-09 .. PRESENT] Viettel IDC | Product Engineer (Cloud Compute & VM Services)
+  └─ Engineering and operating enterprise Cloud Compute & VM infrastructure.
 
 [2025-05 .. 2025-09] An Hưng Technologies @ Collins Aerospace (Da Nang Intl. Airport) | System Engineer
   └─ Tier-2 support for mission-critical airport systems (99.9% uptime), Zabbix monitoring & shell automation.
@@ -90,4 +104,4 @@ monitoring_security:
 
 ---
 
-<sub><code>$ echo "Open to connecting on VMware Cloud, Infrastructure & Security"</code> · <a href="https://www.linkedin.com/in/nhokhoa8429b/">LinkedIn</a> · <a href="mailto:nhokhoa0908@gmail.com">nhokhoa0908@gmail.com</a></sub>
+<sub><code>$ echo "Open to connecting on Cloud Compute, Infrastructure & Security"</code> · <a href="https://www.linkedin.com/in/nhokhoa8429b/">LinkedIn</a> · <a href="mailto:nhokhoa0908@gmail.com">nhokhoa0908@gmail.com</a></sub>
