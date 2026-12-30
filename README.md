@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%80%94+Nguy%E1%BB%85n+Nho+Khoa+%7C+Cloud+%26+Systems+Engineer;%24+ssh+khoa%40viettel-idc+%E2%80%94+VMware+Cloud+%26+VM+Services;%24+verify-certs+%E2%80%94+Security%2B+%7C+CCNA+%7C+CyberOps+%7C+IELTS+7.0" alt="Terminal Prompt Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%80%94+Nguy%E1%BB%85n+Nho+Khoa+%7C+Cloud+%26+Systems+Engineer;%24+ssh+khoann%40viettelidc.com.vn+%E2%80%94+VMware+Cloud+%26+VM+Services;%24+verify-certs+%E2%80%94+Security%2B+%7C+CCNA+%7C+CyberOps+%7C+IELTS+7.0" alt="Terminal Prompt Typing SVG" />
 </p>
 
 ```text
